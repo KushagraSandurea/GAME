@@ -1,0 +1,16 @@
+{
+  "templates": [
+    {
+      "id": "sentinel",
+      "name": "Sentinel",
+      "behavior": "aggressive",
+      "hp": 80
+    },
+    {
+      "id": "seer",
+      "name": "Seer",
+      "behavior": "ambush",
+      "hp": 60
+    }
+  ]
+}

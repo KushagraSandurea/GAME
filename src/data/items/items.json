@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "med_kit",
+      "name": "Med Kit",
+      "type": "consumable",
+      "description": "Restores 25 HP."
+    },
+    {
+      "id": "shadow_cloak",
+      "name": "Shadow Cloak",
+      "type": "gear",
+      "description": "Improves stealth movement in dark regions."
+    }
+  ]
+}

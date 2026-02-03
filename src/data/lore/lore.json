@@ -1,0 +1,19 @@
+{
+  "fragments": [
+    {
+      "id": "lore_00",
+      "title": "The First Break",
+      "text": "When the Vale cracked, the stars whispered in glyphs."
+    },
+    {
+      "id": "lore_01",
+      "title": "A City That Remembers",
+      "text": "The streets record every footstep, replaying them at dusk."
+    },
+    {
+      "id": "arg_cipher",
+      "title": "ARG: The Vale Cipher",
+      "text": "Symbols etched near the hub read: V4L3-00/13/21. Decode the triad to reveal the hidden gate."
+    }
+  ]
+}
