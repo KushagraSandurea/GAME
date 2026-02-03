@@ -1,0 +1,1486 @@
+{
+  "levels": [
+    {
+      "id": "hub_00",
+      "name": "Hub Level 00",
+      "region": "hub",
+      "type": "story",
+      "description": "A hub zone with story beats and secrets.",
+      "connections": [
+        "forest_01",
+        "city_02"
+      ],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_00"
+      ],
+      "secrets": [
+        "secret_00"
+      ],
+      "boss": {
+        "name": "Warden",
+        "phase_count": 3
+      }
+    },
+    {
+      "id": "forest_01",
+      "name": "Forest Level 01",
+      "region": "forest",
+      "type": "story",
+      "description": "A forest zone with story beats and secrets.",
+      "connections": [
+        "hub_00",
+        "ruins_03"
+      ],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_01"
+      ],
+      "secrets": [
+        "secret_01"
+      ],
+      "boss": null
+    },
+    {
+      "id": "city_02",
+      "name": "City Level 02",
+      "region": "city",
+      "type": "story",
+      "description": "A city zone with story beats and secrets.",
+      "connections": [
+        "hub_00",
+        "underground_04"
+      ],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_02"
+      ],
+      "secrets": [
+        "secret_02"
+      ],
+      "boss": null
+    },
+    {
+      "id": "ruins_03",
+      "name": "Ruins Level 03",
+      "region": "ruins",
+      "type": "story",
+      "description": "A ruins zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_03"
+      ],
+      "secrets": [
+        "secret_03"
+      ],
+      "boss": null
+    },
+    {
+      "id": "underground_04",
+      "name": "Underground Level 04",
+      "region": "underground",
+      "type": "story",
+      "description": "A underground zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_04"
+      ],
+      "secrets": [
+        "secret_04"
+      ],
+      "boss": null
+    },
+    {
+      "id": "futuristic_05",
+      "name": "Futuristic Level 05",
+      "region": "futuristic",
+      "type": "story",
+      "description": "A futuristic zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_05"
+      ],
+      "secrets": [
+        "secret_05"
+      ],
+      "boss": null
+    },
+    {
+      "id": "coastal_06",
+      "name": "Coastal Level 06",
+      "region": "coastal",
+      "type": "story",
+      "description": "A coastal zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_06"
+      ],
+      "secrets": [
+        "secret_06"
+      ],
+      "boss": null
+    },
+    {
+      "id": "desert_07",
+      "name": "Desert Level 07",
+      "region": "desert",
+      "type": "story",
+      "description": "A desert zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_07"
+      ],
+      "secrets": [
+        "secret_07"
+      ],
+      "boss": null
+    },
+    {
+      "id": "hub_08",
+      "name": "Hub Level 08",
+      "region": "hub",
+      "type": "story",
+      "description": "A hub zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_08"
+      ],
+      "secrets": [
+        "secret_08"
+      ],
+      "boss": null
+    },
+    {
+      "id": "forest_09",
+      "name": "Forest Level 09",
+      "region": "forest",
+      "type": "story",
+      "description": "A forest zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_09"
+      ],
+      "secrets": [
+        "secret_09"
+      ],
+      "boss": null
+    },
+    {
+      "id": "city_10",
+      "name": "City Level 10",
+      "region": "city",
+      "type": "story",
+      "description": "A city zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_10"
+      ],
+      "secrets": [
+        "secret_10"
+      ],
+      "boss": null
+    },
+    {
+      "id": "ruins_11",
+      "name": "Ruins Level 11",
+      "region": "ruins",
+      "type": "story",
+      "description": "A ruins zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_11"
+      ],
+      "secrets": [
+        "secret_11"
+      ],
+      "boss": null
+    },
+    {
+      "id": "underground_12",
+      "name": "Underground Level 12",
+      "region": "underground",
+      "type": "story",
+      "description": "A underground zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_12"
+      ],
+      "secrets": [
+        "secret_12"
+      ],
+      "boss": null
+    },
+    {
+      "id": "futuristic_13",
+      "name": "Futuristic Level 13",
+      "region": "futuristic",
+      "type": "story",
+      "description": "A futuristic zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_13"
+      ],
+      "secrets": [
+        "secret_13"
+      ],
+      "boss": {
+        "name": "Warden",
+        "phase_count": 3
+      }
+    },
+    {
+      "id": "coastal_14",
+      "name": "Coastal Level 14",
+      "region": "coastal",
+      "type": "story",
+      "description": "A coastal zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_14"
+      ],
+      "secrets": [
+        "secret_14"
+      ],
+      "boss": null
+    },
+    {
+      "id": "desert_15",
+      "name": "Desert Level 15",
+      "region": "desert",
+      "type": "story",
+      "description": "A desert zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_15"
+      ],
+      "secrets": [
+        "secret_15"
+      ],
+      "boss": null
+    },
+    {
+      "id": "hub_16",
+      "name": "Hub Level 16",
+      "region": "hub",
+      "type": "story",
+      "description": "A hub zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_16"
+      ],
+      "secrets": [
+        "secret_16"
+      ],
+      "boss": null
+    },
+    {
+      "id": "forest_17",
+      "name": "Forest Level 17",
+      "region": "forest",
+      "type": "story",
+      "description": "A forest zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_17"
+      ],
+      "secrets": [
+        "secret_17"
+      ],
+      "boss": null
+    },
+    {
+      "id": "city_18",
+      "name": "City Level 18",
+      "region": "city",
+      "type": "story",
+      "description": "A city zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_18"
+      ],
+      "secrets": [
+        "secret_18"
+      ],
+      "boss": null
+    },
+    {
+      "id": "ruins_19",
+      "name": "Ruins Level 19",
+      "region": "ruins",
+      "type": "story",
+      "description": "A ruins zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_19"
+      ],
+      "secrets": [
+        "secret_19"
+      ],
+      "boss": null
+    },
+    {
+      "id": "underground_20",
+      "name": "Underground Level 20",
+      "region": "underground",
+      "type": "side",
+      "description": "A underground zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_20"
+      ],
+      "secrets": [
+        "secret_20"
+      ],
+      "boss": null
+    },
+    {
+      "id": "futuristic_21",
+      "name": "Futuristic Level 21",
+      "region": "futuristic",
+      "type": "side",
+      "description": "A futuristic zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_21"
+      ],
+      "secrets": [
+        "secret_21"
+      ],
+      "boss": null
+    },
+    {
+      "id": "coastal_22",
+      "name": "Coastal Level 22",
+      "region": "coastal",
+      "type": "side",
+      "description": "A coastal zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_22"
+      ],
+      "secrets": [
+        "secret_22"
+      ],
+      "boss": null
+    },
+    {
+      "id": "desert_23",
+      "name": "Desert Level 23",
+      "region": "desert",
+      "type": "side",
+      "description": "A desert zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_23"
+      ],
+      "secrets": [
+        "secret_23"
+      ],
+      "boss": null
+    },
+    {
+      "id": "hub_24",
+      "name": "Hub Level 24",
+      "region": "hub",
+      "type": "side",
+      "description": "A hub zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_24"
+      ],
+      "secrets": [
+        "secret_24"
+      ],
+      "boss": null
+    },
+    {
+      "id": "forest_25",
+      "name": "Forest Level 25",
+      "region": "forest",
+      "type": "side",
+      "description": "A forest zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_25"
+      ],
+      "secrets": [
+        "secret_25"
+      ],
+      "boss": null
+    },
+    {
+      "id": "city_26",
+      "name": "City Level 26",
+      "region": "city",
+      "type": "side",
+      "description": "A city zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_26"
+      ],
+      "secrets": [
+        "secret_26"
+      ],
+      "boss": {
+        "name": "Warden",
+        "phase_count": 3
+      }
+    },
+    {
+      "id": "ruins_27",
+      "name": "Ruins Level 27",
+      "region": "ruins",
+      "type": "side",
+      "description": "A ruins zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_27"
+      ],
+      "secrets": [
+        "secret_27"
+      ],
+      "boss": null
+    },
+    {
+      "id": "underground_28",
+      "name": "Underground Level 28",
+      "region": "underground",
+      "type": "side",
+      "description": "A underground zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_28"
+      ],
+      "secrets": [
+        "secret_28"
+      ],
+      "boss": null
+    },
+    {
+      "id": "futuristic_29",
+      "name": "Futuristic Level 29",
+      "region": "futuristic",
+      "type": "side",
+      "description": "A futuristic zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_29"
+      ],
+      "secrets": [
+        "secret_29"
+      ],
+      "boss": null
+    },
+    {
+      "id": "coastal_30",
+      "name": "Coastal Level 30",
+      "region": "coastal",
+      "type": "side",
+      "description": "A coastal zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_30"
+      ],
+      "secrets": [
+        "secret_30"
+      ],
+      "boss": null
+    },
+    {
+      "id": "desert_31",
+      "name": "Desert Level 31",
+      "region": "desert",
+      "type": "side",
+      "description": "A desert zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_31"
+      ],
+      "secrets": [
+        "secret_31"
+      ],
+      "boss": null
+    },
+    {
+      "id": "hub_32",
+      "name": "Hub Level 32",
+      "region": "hub",
+      "type": "side",
+      "description": "A hub zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_32"
+      ],
+      "secrets": [
+        "secret_32"
+      ],
+      "boss": null
+    },
+    {
+      "id": "forest_33",
+      "name": "Forest Level 33",
+      "region": "forest",
+      "type": "side",
+      "description": "A forest zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_33"
+      ],
+      "secrets": [
+        "secret_33"
+      ],
+      "boss": null
+    },
+    {
+      "id": "city_34",
+      "name": "City Level 34",
+      "region": "city",
+      "type": "side",
+      "description": "A city zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_34"
+      ],
+      "secrets": [
+        "secret_34"
+      ],
+      "boss": null
+    },
+    {
+      "id": "ruins_35",
+      "name": "Ruins Level 35",
+      "region": "ruins",
+      "type": "side",
+      "description": "A ruins zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_35"
+      ],
+      "secrets": [
+        "secret_35"
+      ],
+      "boss": null
+    },
+    {
+      "id": "underground_36",
+      "name": "Underground Level 36",
+      "region": "underground",
+      "type": "side",
+      "description": "A underground zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_36"
+      ],
+      "secrets": [
+        "secret_36"
+      ],
+      "boss": null
+    },
+    {
+      "id": "futuristic_37",
+      "name": "Futuristic Level 37",
+      "region": "futuristic",
+      "type": "side",
+      "description": "A futuristic zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_37"
+      ],
+      "secrets": [
+        "secret_37"
+      ],
+      "boss": null
+    },
+    {
+      "id": "coastal_38",
+      "name": "Coastal Level 38",
+      "region": "coastal",
+      "type": "side",
+      "description": "A coastal zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_38"
+      ],
+      "secrets": [
+        "secret_38"
+      ],
+      "boss": null
+    },
+    {
+      "id": "desert_39",
+      "name": "Desert Level 39",
+      "region": "desert",
+      "type": "side",
+      "description": "A desert zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_39"
+      ],
+      "secrets": [
+        "secret_39"
+      ],
+      "boss": {
+        "name": "Warden",
+        "phase_count": 3
+      }
+    },
+    {
+      "id": "hub_40",
+      "name": "Hub Level 40",
+      "region": "hub",
+      "type": "hidden",
+      "description": "A hub zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_40"
+      ],
+      "secrets": [
+        "secret_40"
+      ],
+      "boss": null
+    },
+    {
+      "id": "forest_41",
+      "name": "Forest Level 41",
+      "region": "forest",
+      "type": "hidden",
+      "description": "A forest zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_41"
+      ],
+      "secrets": [
+        "secret_41"
+      ],
+      "boss": null
+    },
+    {
+      "id": "city_42",
+      "name": "City Level 42",
+      "region": "city",
+      "type": "hidden",
+      "description": "A city zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_42"
+      ],
+      "secrets": [
+        "secret_42"
+      ],
+      "boss": null
+    },
+    {
+      "id": "ruins_43",
+      "name": "Ruins Level 43",
+      "region": "ruins",
+      "type": "hidden",
+      "description": "A ruins zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_43"
+      ],
+      "secrets": [
+        "secret_43"
+      ],
+      "boss": null
+    },
+    {
+      "id": "underground_44",
+      "name": "Underground Level 44",
+      "region": "underground",
+      "type": "hidden",
+      "description": "A underground zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_44"
+      ],
+      "secrets": [
+        "secret_44"
+      ],
+      "boss": null
+    },
+    {
+      "id": "futuristic_45",
+      "name": "Futuristic Level 45",
+      "region": "futuristic",
+      "type": "hidden",
+      "description": "A futuristic zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_45"
+      ],
+      "secrets": [
+        "secret_45"
+      ],
+      "boss": null
+    },
+    {
+      "id": "coastal_46",
+      "name": "Coastal Level 46",
+      "region": "coastal",
+      "type": "hidden",
+      "description": "A coastal zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_46"
+      ],
+      "secrets": [
+        "secret_46"
+      ],
+      "boss": null
+    },
+    {
+      "id": "desert_47",
+      "name": "Desert Level 47",
+      "region": "desert",
+      "type": "hidden",
+      "description": "A desert zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_47"
+      ],
+      "secrets": [
+        "secret_47"
+      ],
+      "boss": null
+    },
+    {
+      "id": "hub_48",
+      "name": "Hub Level 48",
+      "region": "hub",
+      "type": "hidden",
+      "description": "A hub zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_48"
+      ],
+      "secrets": [
+        "secret_48"
+      ],
+      "boss": null
+    },
+    {
+      "id": "forest_49",
+      "name": "Forest Level 49",
+      "region": "forest",
+      "type": "hidden",
+      "description": "A forest zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_49"
+      ],
+      "secrets": [
+        "secret_49"
+      ],
+      "boss": null
+    },
+    {
+      "id": "city_50",
+      "name": "City Level 50",
+      "region": "city",
+      "type": "hidden",
+      "description": "A city zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_50"
+      ],
+      "secrets": [
+        "secret_50"
+      ],
+      "boss": null
+    },
+    {
+      "id": "ruins_51",
+      "name": "Ruins Level 51",
+      "region": "ruins",
+      "type": "hidden",
+      "description": "A ruins zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_51"
+      ],
+      "secrets": [
+        "secret_51"
+      ],
+      "boss": null
+    },
+    {
+      "id": "underground_52",
+      "name": "Underground Level 52",
+      "region": "underground",
+      "type": "hidden",
+      "description": "A underground zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_52"
+      ],
+      "secrets": [
+        "secret_52"
+      ],
+      "boss": {
+        "name": "Warden",
+        "phase_count": 3
+      }
+    },
+    {
+      "id": "futuristic_53",
+      "name": "Futuristic Level 53",
+      "region": "futuristic",
+      "type": "hidden",
+      "description": "A futuristic zone with story beats and secrets.",
+      "connections": [],
+      "enemies": [
+        {
+          "name": "Sentinel",
+          "x": 420,
+          "y": 320
+        },
+        {
+          "name": "Drifter",
+          "x": 520,
+          "y": 280
+        }
+      ],
+      "lore_fragments": [
+        "lore_53"
+      ],
+      "secrets": [
+        "secret_53"
+      ],
+      "boss": null
+    }
+  ]
+}

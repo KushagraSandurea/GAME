@@ -1,0 +1,14 @@
+{
+  "skills": [
+    {
+      "id": "dash_mastery",
+      "name": "Dash Mastery",
+      "description": "Reduce stamina cost when dashing."
+    },
+    {
+      "id": "silent_step",
+      "name": "Silent Step",
+      "description": "Reduce detection radius while sneaking."
+    }
+  ]
+}

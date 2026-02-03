@@ -1,0 +1,12 @@
+{
+  "npc_dialog": [
+    {
+      "id": "mentor_intro",
+      "lines": [
+        {"speaker": "Mentor", "text": "The Vale is broken, but not beyond repair."},
+        {"speaker": "Player", "text": "Where do I begin?"},
+        {"speaker": "Mentor", "text": "Start in the hub. Follow the echoes."}
+      ]
+    }
+  ]
+}
